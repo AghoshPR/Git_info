@@ -20,4 +20,9 @@ class MyView2(View):
     
 # added whishlist
 
+
 # now iam wokring onthe order -- not completed ajsbfijbdisjdfdfss  completed
+
+
+# im fuxed UI of the page
+
