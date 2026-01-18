@@ -19,3 +19,6 @@ class MyView2(View):
         return HttpResponse("cart created")
     
 # added whishlist
+
+
+# im fuxed UI of the page
