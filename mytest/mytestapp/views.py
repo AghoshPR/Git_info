@@ -19,3 +19,5 @@ class MyView2(View):
         return HttpResponse("cart created")
     
 # added whishlist
+
+# now iam wokring onthe order -- not completed
