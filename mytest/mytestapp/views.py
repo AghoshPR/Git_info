@@ -20,4 +20,4 @@ class MyView2(View):
     
 # added whishlist
 
-# now iam wokring onthe order -- not completed
+# now iam wokring onthe order -- not completed ajsbfijbdisjdfdfss  completed
