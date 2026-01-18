@@ -17,3 +17,5 @@ class MyView2(View):
     def get(self,request):
 
         return HttpResponse("cart created")
+    
+# added whishlist
