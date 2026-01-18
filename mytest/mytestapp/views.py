@@ -10,3 +10,10 @@ class MyView(View):
     def get(self,request):
 
         return HttpResponse("hello")
+
+
+class MyView2(View):
+
+    def get(self,request):
+
+        return HttpResponse("cart created")
